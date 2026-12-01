@@ -21,13 +21,13 @@
   },
   "homepage": "https://github.com/canpok1/google-tasks-bridge#readme",
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.9",
     "@google/clasp": "^3.4.1",
-    "@types/google-apps-script": "^2.0.13",
-    "@types/node": "^26.6.5",
+    "@types/google-apps-script": "^2.0.18",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.3"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "private": true,
   "type": "module"
